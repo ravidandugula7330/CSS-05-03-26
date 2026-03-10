@@ -1,0 +1,48 @@
+
+  /* 1.psudo selectors */
+/* .kalasani{ 
+    height: 100px;
+    width: 100px;
+    color: blue;
+    margin: 450px;
+}
+.kalasani:hover{
+    background-color: greenyellow;
+}
+
+a:link{
+background-color: brown;
+}
+a:hover{
+    background-color: silver;
+     cursor: pointer; 
+    cursor: grab;
+}
+a:active{
+    background-color: black;
+
+}
+a:visited{
+    color: aqua;
+}               */
+
+    /* 2.psudo element selector */
+
+    h1::first-letter{
+        color: aqua;
+        font-size: 50px;
+    }
+    p::first-line{
+        color: brown;
+    }
+    p::selection{
+        background-color:blue;
+        color:yellowgreen;
+    }
+    h2::before{
+        content: "Garikala ";
+    }
+    h2::after{
+        content: " Rao";
+    }
+       /* 3.Transforms */
